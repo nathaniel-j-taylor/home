@@ -52,6 +52,16 @@ body {
     display: inline-block;
     width: 100%;
 }
+    
+.subsection-header img {
+    height: 10px;
+    object-fit: contain;
+}
+
+.subsection-header span {
+    display: inline-block;
+    width: 100%;
+}
 
 .footer img {
     height: 100%;
@@ -66,6 +76,11 @@ body {
     margin-right: 10px;
     padding-top: 5px;
     padding-bottom: 5px;
+}
+
+a {
+  color: black;
+  text-decoration: none;
 }
 
 p {
@@ -123,6 +138,18 @@ h4 {
 .section-h4 {
     margin-left: 10px;
     margin-right: 10px;
+}
+
+.subsection-header {
+    background-color: palegreen;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    text-decoration: none;
 }
 
 @media screen and (max-width: 480px) {
