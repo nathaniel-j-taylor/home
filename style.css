@@ -61,6 +61,7 @@ body {
 .subsection-header span {
     display: inline-block;
     width: 100%;
+    font-weight: normal;
 }
 
 .footer img {
@@ -135,6 +136,11 @@ h4 {
     margin-right: 10px;
 }
 
+.subsection-body {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
 .section-h4 {
     margin-left: 10px;
     margin-right: 10px;
@@ -149,6 +155,7 @@ h4 {
     margin-top: 10px;
     margin-left: 10px;
     margin-right: 10px;
+    margin-bottom: 10px;
     text-decoration: none;
 }
 
@@ -159,7 +166,7 @@ h4 {
     .footer {
         height: 30px;
     }
-    p, ul {
+    p, ul, span {
         font-size: 12px;
     }
     h4 {
@@ -183,7 +190,7 @@ h4 {
     .footer {
         height: 40px;
     }
-    p, ul {
+    p, ul, span {
         font-size: 14px;
     }
     h4 {
@@ -207,7 +214,7 @@ h4 {
     .footer {
         height: 40px;
     }
-    p, ul {
+    p, ul, span {
         font-size: 15px;
     }
     h4 {
