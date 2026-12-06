@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?> 
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9"> 
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"> 
 <url>
   <loc>https://nathaniel-j-taylor.github.io/home</loc>
 </url>
@@ -10,10 +10,43 @@
   <loc>https://nathaniel-j-taylor.github.io/home/career</loc>
 </url>
 <url>
+  <loc>https://nathaniel-j-taylor.github.io/home/career-assistant-web-developer</loc>
+</url>
+<url>
+  <loc>https://nathaniel-j-taylor.github.io/home/career-digital-production-coordinator</loc>
+</url>
+<url>
+  <loc>https://nathaniel-j-taylor.github.io/home/career-design-and-production-specialist</loc>
+</url>
+<url>
+  <loc>https://nathaniel-j-taylor.github.io/home/career-production-and-development-coordinator</loc>
+</url>
+<url>
+  <loc>https://nathaniel-j-taylor.github.io/home/career-previous-positions-held</loc>
+</url>  
+<url>
   <loc>https://nathaniel-j-taylor.github.io/home/honours</loc>
 </url>
 <url>
+  <loc>https://nathaniel-j-taylor.github.io/home/honours-annual</loc>
+</url>
+<url>
+  <loc>https://nathaniel-j-taylor.github.io/home/honours-monthly</loc>
+</url>
+<url>
   <loc>https://nathaniel-j-taylor.github.io/home/portfolio</loc>
+</url>
+<url>
+  <loc>https://nathaniel-j-taylor.github.io/home/portfolio-raa-strip-map-itineraries</loc>
+</url>
+<url>
+  <loc>https://nathaniel-j-taylor.github.io/home/portfolio-raa-early-careers-edms</loc>
+</url>
+<url>
+  <loc>https://nathaniel-j-taylor.github.io/home/portfolio-raa-finance-loan-application-email-templates</loc>
+</url>
+<url>
+  <loc>https://nathaniel-j-taylor.github.io/home/portfolio-raa-street-smart-edms</loc>
 </url>
 <url>
   <loc>https://nathaniel-j-taylor.github.io/home/skills</loc>
